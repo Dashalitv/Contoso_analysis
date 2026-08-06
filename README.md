@@ -76,6 +76,6 @@ Query: [Retention analysis](/Retention_analysis.sql)
 
 ## Стек
 **СУБД**: PostgreSQL
-**Инструменты анализа:**: PostgreSQL, VS Code
+**Инструменты анализа:** PostgreSQL, VS Code
 
 
