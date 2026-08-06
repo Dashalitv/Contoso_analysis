@@ -76,4 +76,10 @@ Query: [Retention analysis](/Retention_analysis.sql)
 
 ## Стек
 **СУБД**: PostgreSQL
+<<<<<<< HEAD
 **Инструменты анализа:**: VS Code, DBeaver
+=======
+**Инструменты анализа:** PostgreSQL, VS Code
+
+
+>>>>>>> 209a758ec2a148f3db46058d03d7d65f343ddb08
